@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Pretendard', "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-shikaku-deep: #18181b;
+  --color-shikaku-medium: #ffffff;
+  --color-shikaku-neon: #000000;
+}
+
+body {
+  background-color: #fafafa;
+  color: #18181b;
+  font-family: 'Pretendard', var(--font-sans);
+  overflow-x: hidden;
+  user-select: none;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* Fallback classes or utility styles for Immersive UI theme design specifications */
+.bg-shikaku-deep {
+  background-color: #18181b;
+}
+
+.bg-shikaku-medium {
+  background-color: #ffffff;
+}
+
+.text-shikaku-neon {
+  color: #000000;
+}
+
+.border-shikaku-neon {
+  border-color: #000000;
+}
+
+.bg-shikaku-neon-alpha {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.glow-neon {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.glow-purple {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f4f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* Animations and helpers */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.35);
+  }
+}
+
+.glow-active {
+  animation: pulseGlow 1.8s infinite ease-in-out;
+}
+

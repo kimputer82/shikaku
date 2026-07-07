@@ -1,0 +1,6 @@
+{
+  "name": "네모네모 시카쿠 탐험대",
+  "description": "네모네모 시카쿠 퍼즐 게임을 교사와 학생들이 함께 실시간으로 플레잉 및 모니터링할 수 있는 개별 모드 전용 탐험대 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
