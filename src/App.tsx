@@ -12,7 +12,7 @@ import StudentBoard from "./components/StudentBoard";
 import TeacherDashboard from "./components/TeacherDashboard";
 import { motion, AnimatePresence } from "motion/react";
 import { Compass, Sparkles, User, Key, ArrowRight, ShieldCheck, Gamepad2, Info, Users, AlertCircle, RefreshCw } from "lucide-react";
-import kimputerLogo from "./assets/images/kimputer_logo_1781587303919.jpg";
+import kimputerLogo from "./assets/images/kimputer_logo_1781587303919.png";
 
 export default function App() {
   const [screen, setScreen] = useState<'LOGIN' | 'STUDENT_PLAY' | 'TEACHER_DASH'>('LOGIN');
