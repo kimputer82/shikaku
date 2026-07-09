@@ -119,10 +119,10 @@ export default function TeacherDashboard({
 
           <div 
             onClick={handleCopyCode}
-            className="bg-zinc-50 py-5 px-6 rounded-2xl border-2 border-dashed border-zinc-350 hover:border-zinc-950 cursor-pointer transition-all active:scale-98 group relative"
+            className="bg-zinc-50 py-5 px-4 rounded-2xl border-2 border-dashed border-zinc-350 hover:border-zinc-950 cursor-pointer transition-all active:scale-98 group relative overflow-hidden"
             title="접속코드 복사하기"
           >
-            <div className="text-5xl font-display font-black text-zinc-950 tracking-widest block font-mono">
+            <div className="text-3xl sm:text-4xl md:text-5xl font-display font-black text-zinc-950 tracking-widest block font-mono break-all max-w-full">
               {roomCode}
             </div>
             <div className="mt-2 text-[10px] text-zinc-500 flex items-center justify-center gap-1 font-bold">
@@ -140,8 +140,11 @@ export default function TeacherDashboard({
             </div>
           </div>
 
-          <div className="mt-4 text-xs text-zinc-500">
-            접속 링크: <span className="font-mono bg-zinc-100 px-2 py-1 rounded-md text-zinc-800 text-[11px] break-all border border-zinc-200">{window.location.origin}</span>
+          <div className="mt-4 text-xs text-zinc-500 flex flex-col gap-1 items-center min-w-0 w-full">
+            <span className="text-zinc-400">접속 링크</span>
+            <span className="font-mono bg-zinc-100 px-2 py-1 rounded-md text-zinc-850 text-[11px] break-all border border-zinc-200 w-full max-w-full select-all overflow-hidden text-center">
+              {window.location.origin}
+            </span>
           </div>
         </div>
 
